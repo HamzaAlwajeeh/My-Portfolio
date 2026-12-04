@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamza Alwajeeh — Flutter Developer &amp; UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Hamza Alwajeeh — Team Leader at HAS Technologies, Flutter Developer & UI/UX Designer from Hadramaut, Yemen." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+  <div class="bg-grid-pattern" aria-hidden="true"></div>
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" data-jump="top">
+        <span class="brand-avatar"><img src="assets/profile.jpg" alt="Hamza Alwajeeh" /></span>
+        <span data-i18n="brandName">Hamza Alwajeeh</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" data-jump="about" data-i18n="navAbout">About</a>
+        <a href="#work" data-jump="work" data-i18n="navWork">Work</a>
+        <a href="#experience" data-jump="experience" data-i18n="navExp">Experience</a>
+        <a href="#capabilities" data-jump="capabilities" data-i18n="navCap">Skills</a>
+        <a href="#contact" data-jump="contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" id="cmdTrigger" class="cmd-trigger" aria-label="Quick Command Menu">
+          <span data-i18n="cmdQuick">Quick Menu</span>
+          <span class="cmd-kbd">⌘K</span>
+        </button>
+        <button type="button" id="themeToggle" class="theme-btn" aria-label="Switch to Dark Mode"></button>
+        <button type="button" id="langToggle" class="lang-btn" data-i18n="langBtn">عربي</button>
+        <button type="button" class="btn btn-primary btn-sm nav-cta-desktop" data-download-cv data-i18n="navCv">Download CV</button>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a href="#about" data-jump="about" data-i18n="navAbout">About</a>
+      <a href="#work" data-jump="work" data-i18n="navWork">Work</a>
+      <a href="#experience" data-jump="experience" data-i18n="navExp">Experience</a>
+      <a href="#capabilities" data-jump="capabilities" data-i18n="navCap">Skills</a>
+      <a href="#contact" data-jump="contact" data-i18n="navContact">Contact</a>
+    </div>
+  </header>
+
+  <!-- Dedicated Full Case Study View -->
+  <section id="casePageView" class="case-page">
+    <div class="container" id="casePageBody"></div>
+  </section>
+
+  <!-- Main Home View -->
+  <main id="homeView">
+    <section id="top" class="hero">
+      <div class="container hero-vertical">
+        <div class="hero-halo-wrap reveal reveal-delay-1">
+          <div class="hero-halo-gap">
+            <div class="hero-halo-img">
+              <img src="assets/profile.jpg" alt="Hamza Alwajeeh — Flutter Developer and UI/UX Designer" />
+            </div>
+          </div>
+        </div>
+
+        <p class="hero-greeting reveal reveal-delay-1" data-i18n="heroGreeting">Hi, I'm</p>
+        <h1 class="hero-editorial-h1 reveal reveal-delay-2" data-i18n="heroName">Hamza Alwajeeh</h1>
+
+        <p class="inline-role-line reveal reveal-delay-2" aria-live="polite">
+          <span id="typewriterText" class="typewriter-text role-flutter">Flutter Developer</span><span class="type-cursor" aria-hidden="true"></span>
+        </p>
+
+        <p class="hero-lead reveal reveal-delay-3" data-i18n="heroLead">
+          Building cross-platform Flutter applications, designing intuitive Figma interfaces, and leading software teams at HAS Technologies.
+        </p>
+
+        <div class="hero-actions reveal reveal-delay-3">
+          <a href="#work" class="btn btn-primary" data-i18n="ctaWork">Explore Selected Work</a>
+          <button type="button" class="btn btn-accent-soft" data-download-cv data-i18n="ctaCv">Download CV (PDF)</button>
+          <button type="button" class="btn btn-secondary" data-copy-email data-i18n="ctaCopy">Copy Email</button>
+        </div>
+
+        <div class="proof-strip reveal reveal-delay-4">
+          <div class="proof-item">
+            <strong data-count-target="170" data-count-plus="true">170+</strong>
+            <span data-i18n="proof1Lbl">University students taught</span>
+          </div>
+          <div class="proof-item">
+            <strong data-count-target="5" data-count-plus="true">5+</strong>
+            <span data-i18n="proof2Lbl">Team members led (SDLC)</span>
+          </div>
+          <div class="proof-item">
+            <strong data-count-target="7" data-count-plus="false">7</strong>
+            <span data-i18n="proof3Lbl">Projects &amp; case studies</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Bento Grid -->
+    <section id="about" class="bento-section">
+      <div class="container">
+        <div class="bento-grid">
+          <div class="bento-card bento-span-8 reveal reveal-delay-1">
+            <div>
+              <div class="bento-kicker" data-i18n="bento1Kicker">About &amp; Leadership</div>
+              <h3 data-i18n="bento1Title">Design thinking backed by production Flutter engineering.</h3>
+              <p data-i18n="bento1Desc">As Team Leader, System Analyst &amp; UI/UX Designer at HAS Technologies, I bridge organizational requirements, Figma design systems, and scalable Flutter codebases.</p>
+            </div>
+          </div>
+
+          <div class="bento-card bento-span-4 reveal reveal-delay-2">
+            <div>
+              <div class="bento-kicker" data-i18n="bento3Kicker">Academic Distinction</div>
+              <div class="bento-gpa">96.20%</div>
+              <p data-i18n="bento3Sub">B.Sc. Information Technology · Al-Rayan University (2026)</p>
+            </div>
+          </div>
+
+          <div class="bento-card bento-span-12 reveal reveal-delay-3">
+            <div>
+              <div class="bento-kicker" data-i18n="bento4Kicker">How I Deliver</div>
+              <h3 data-i18n="bento4Title">From system analysis to shipped mobile product</h3>
+              <svg class="svg-connector-wrap" viewBox="0 0 600 32" fill="none" aria-hidden="true">
+                <path class="draw-path" d="M 40 16 C 140 16, 160 16, 300 16 C 440 16, 460 16, 560 16" stroke="url(#procGrad)" stroke-width="2" stroke-linecap="round"/>
+                <circle class="draw-node" cx="40" cy="16" r="5" fill="#1D4ED8"/>
+                <circle class="draw-node" cx="300" cy="16" r="5" fill="#0F766E"/>
+                <circle class="draw-node" cx="560" cy="16" r="5" fill="#1D4ED8"/>
+                <defs>
+                  <linearGradient id="procGrad" x1="40" y1="16" x2="560" y2="16" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#1D4ED8"/>
+                    <stop offset="0.5" stop-color="#0F766E"/>
+                    <stop offset="1" stop-color="#1D4ED8"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+              <div class="process-mini-row">
+                <div class="process-mini-step"><span>01</span><strong data-i18n="step1">Analysis &amp; Figma</strong></div>
+                <div class="process-mini-step"><span>02</span><strong data-i18n="step2">Flutter Clean Arch</strong></div>
+                <div class="process-mini-step"><span>03</span><strong data-i18n="step3">SDLC &amp; Delivery</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="workEyebrow">01 / Selected Work</span>
+            <h2 class="section-title" data-i18n="workTitle">Projects &amp; Case Studies</h2>
+            <p class="section-sub" data-i18n="workSub">Click any project to explore its full details.</p>
+          </div>
+          <div class="work-controls">
+            <div id="filterBar" class="filter-bar" role="tablist" aria-label="Filter projects">
+              <button type="button" class="filter-pill active" data-filter="all" data-i18n="filterAll">All (7)</button>
+              <button type="button" class="filter-pill" data-filter="flutter" data-i18n="filterFlutter">Flutter Apps</button>
+              <button type="button" class="filter-pill" data-filter="uiux" data-i18n="filterUiux">UI/UX Design</button>
+              <button type="button" class="filter-pill" data-filter="full" data-i18n="filterFull">Full Product</button>
+            </div>
+            <div id="viewSwitch" class="view-switch" role="group" aria-label="View mode">
+              <button type="button" class="view-btn active" data-view="cards" data-i18n="viewCards">Cards</button>
+              <button type="button" class="view-btn" data-view="index" data-i18n="viewIndex">Index</button>
+            </div>
+          </div>
+        </div>
+        <svg class="section-draw-divider reveal" viewBox="0 0 1080 20" fill="none" aria-hidden="true">
+          <path class="draw-path" d="M 0 10 L 490 10 L 510 4 L 530 16 L 550 10 L 1080 10" stroke="var(--accent-border)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle class="draw-node" cx="520" cy="10" r="3.5" fill="var(--accent)"/>
+        </svg>
+        <div id="projectsContainer" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Work Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="expEyebrow">02 / Experience</span>
+            <h2 class="section-title" data-i18n="expTitle">Work Experience</h2>
+            <p class="section-sub" data-i18n="expSub">Software leadership, university teaching, freelance Flutter development, and UI/UX design.</p>
+          </div>
+        </div>
+        <div id="experienceList" class="swiss-list"></div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="eduEyebrow">03 / Education</span>
+            <h2 class="section-title" data-i18n="eduTitle">Education</h2>
+            <p class="section-sub" data-i18n="eduSub">Academic foundation in Information Technology with top-tier honors.</p>
+          </div>
+        </div>
+        <div id="educationList" class="swiss-list"></div>
+      </div>
+    </section>
+
+    <!-- Capabilities & Certifications -->
+    <section id="capabilities" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="capEyebrow">04 / Expertise</span>
+            <h2 class="section-title" data-i18n="capTitle">Tools &amp; Certifications</h2>
+            <p class="section-sub" data-i18n="capSub">Drag or hover the tool strips below to explore my engineering and design stack.</p>
+          </div>
+        </div>
+        <div id="toolsMarquee" class="tools-marquee-wrap reveal"></div>
+        
+      </div>
+    </section>
+
+    <!-- Certificates Gallery (Oldest to Newest) -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="certsEyebrow">05 / Credentials</span>
+            <h2 class="section-title" data-i18n="certsTitle">Certificates &amp; Workshops</h2>
+            <p class="section-sub" data-i18n="certsSub">Ordered chronologically from newest to oldest. Click any certificate to inspect details or download it.</p>
+          </div>
+        </div>
+        <div id="certGalleryGrid" class="cert-gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-section">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="contactEyebrow">06 / Contact</span>
+          <h2 class="section-title" data-i18n="contactTitle">Let's build something clear and dependable.</h2>
+          <p class="section-sub" data-i18n="contactSub">Open to Flutter development, UI/UX design, and software partnerships — remotely or in Hadramaut.</p>
+          <div class="contact-links">
+            <button type="button" class="contact-link-card" data-copy-email style="text-align:start;">
+              <span data-i18n="lblEmail">EMAIL (CLICK TO COPY)</span>
+              <strong>ha20mza60@gmail.com</strong>
+            </button>
+            <a class="contact-link-card" href="tel:+967771832796">
+              <span data-i18n="lblPhone">PHONE · YEMEN</span>
+              <strong dir="ltr">+967 771 832 796</strong>
+            </a>
+            <a class="contact-link-card" href="https://github.com/HamzaAlwajeeh" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="lblGithub">GITHUB</span>
+              <strong>github.com/HamzaAlwajeeh ↗</strong>
+            </a>
+            <a class="contact-link-card" href="https://linkedin.com/in/hamza-alwajeeh" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="lblLinkedin">LINKEDIN</span>
+              <strong>linkedin.com/in/hamza-alwajeeh ↗</strong>
+            </a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-box reveal reveal-delay-2">
+          <div class="form-group">
+            <label for="senderName" data-i18n="formName">Your Name</label>
+            <input type="text" id="senderName" required placeholder="e.g. Tariq / Recruiting Team" />
+          </div>
+          <div class="form-group">
+            <label for="senderEmail" data-i18n="formEmail">Your Email</label>
+            <input type="email" id="senderEmail" required placeholder="name@company.com" />
+          </div>
+          <div class="form-group">
+            <label for="senderMsg" data-i18n="formMsg">Project or Opportunity Details</label>
+            <textarea id="senderMsg" rows="4" required placeholder="Tell me about the app, timeline, or role..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="formSend">Compose Email</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Signature Studio Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-card reveal">
+        <div class="footer-cta-row">
+          <h2 data-i18n="footerHeadline">Have a mobile product or interface in mind?</h2>
+          <div class="footer-cta-actions">
+            <button type="button" class="btn btn-primary btn-sm" data-copy-email data-i18n="ctaCopy">Copy Email</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-download-cv data-i18n="navCv">Download CV</button>
+          </div>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col">
+            <div class="brand" style="margin-bottom:10px;">
+              <span class="brand-avatar"><img src="assets/profile.jpg" alt="Hamza Alwajeeh" /></span>
+              <span data-i18n="brandName">Hamza Alwajeeh</span>
+            </div>
+            <p style="margin:0;font-size:14px;color:var(--ink-secondary);max-width:340px;" data-i18n="footerRole">
+              Team Leader at HAS Technologies · Flutter Developer &amp; UI/UX Designer.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footerNavHead">Navigation</h4>
+            <ul class="footer-nav-list">
+              <li><a href="#about" data-jump="about" data-i18n="navAbout">About</a></li>
+              <li><a href="#work" data-jump="work" data-i18n="navWork">Work</a></li>
+              <li><a href="#experience" data-jump="experience" data-i18n="navExp">Experience</a></li>
+              <li><a href="#capabilities" data-jump="capabilities" data-i18n="navCap">Skills</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 data-i18n="footerSocialHead">Connect</h4>
+            <ul class="footer-nav-list">
+              <li><a href="https://github.com/HamzaAlwajeeh" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+              <li><a href="https://linkedin.com/in/hamza-alwajeeh" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+              <li><a href="https://www.behance.net/gallery/245224751/MySalam-App-UIUX-Case-Study" target="_blank" rel="noopener noreferrer">Behance ↗</a></li>
+              <li><a href="mailto:ha20mza60@gmail.com">ha20mza60@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span data-i18n="footerCopy">© 2026 Hamza Alwajeeh · HAS Technologies</span>
+          <span data-i18n="footerLoc">Hadramaut, Yemen</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Liquid-Glass Floating Dock -->
+  <nav class="floating-dock" aria-label="Quick Floating Navigation">
+    <a href="#top" class="dock-item" data-jump="top" title="Home" aria-label="Home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    </a>
+    <a href="#work" class="dock-item" data-jump="work" title="Work" aria-label="Work">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+    </a>
+    <a href="#experience" class="dock-item" data-jump="experience" title="Experience" aria-label="Experience">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+    </a>
+    <a href="#contact" class="dock-item" data-jump="contact" title="Contact" aria-label="Contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    </a>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <button type="button" id="dockCmdBtn" class="dock-item" title="Quick Menu (⌘K)" aria-label="Quick Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </button>
+    <button type="button" id="dockTopBtn" class="dock-item dock-top-btn" title="Back to top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+  </nav>
+
+  <!-- Command Palette -->
+  <div id="cmdBackdrop" class="cmd-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="cmd-panel">
+      <input type="text" id="cmdInput" class="cmd-input" placeholder="Search projects or quick actions..." autocomplete="off" />
+      <div id="cmdList" class="cmd-list"></div>
+    </div>
+  </div>
+
+  <!-- Certificate Detail Modal -->
+  <div id="certModalBackdrop" class="cert-modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="cert-modal-panel">
+      <button type="button" id="certModalClose" class="cert-modal-close" aria-label="Close">×</button>
+      <div id="certModalBody"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
