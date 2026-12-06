@@ -202,7 +202,7 @@ const PROJECTS = [
       ]
     },
     stack: ["Figma", "E-Commerce UX", "Wireframing", "Prototyping", "Visual Consistency"],
-    links: [{ labelEn: "Visit sioksa.com", labelAr: "زيارة sioksa.com", url: "https://sioksa.com" }]
+    links: [{ labelEn: "View Figma Prototype", labelAr: "عرض التصميم (Prototype)", url: "https://www.figma.com/proto/mfb49q9BqXhrbNxgFSGUVT/SIO?node-id=2-4&t=9MXLilN2nBcYKjwG-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A4" }]
   },
   {
     id: "daily-cash",
@@ -398,13 +398,13 @@ const EXPERIENCE = [
       date: "Jun 2026 – Jul 2026", badge: "Freelance",
       role: "UI/UX Designer", org: "Sio",
       desc: "Designed e-commerce user interfaces and user flows using Figma, focusing on usability and visual consistency.",
-      linkText: "Visit sioksa.com ↗", linkUrl: "https://sioksa.com"
+      linkText: "View Sio Figma Prototype ↗", linkUrl: "https://www.figma.com/proto/mfb49q9BqXhrbNxgFSGUVT/SIO?node-id=2-4&t=9MXLilN2nBcYKjwG-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A4"
     },
     ar: {
       date: "يونيو 2026 – يوليو 2026", badge: "عمل حر",
       role: "مصمم واجهات وتجربة مستخدم (UI/UX)", org: "Sio",
       desc: "تصميم واجهات وتدفقات متجر إلكتروني باستخدام Figma مع التركيز على سهولة الاستخدام والاتساق البصري.",
-      linkText: "زيارة sioksa.com ↗", linkUrl: "https://sioksa.com"
+      linkText: "عرض التصميم (Prototype) ↗", linkUrl: "https://www.figma.com/proto/mfb49q9BqXhrbNxgFSGUVT/SIO?node-id=2-4&t=9MXLilN2nBcYKjwG-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A4"
     }
   },
   {
